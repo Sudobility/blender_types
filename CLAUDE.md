@@ -5,7 +5,8 @@ the Blender web viewer/editor. Bridges `@sudobility/gltf_types` (generic glTF op
 Part of the design in the `blender_plans` repo.
 
 ## Stack
-- TypeScript (strict), ESM. Deps: `@sudobility/gltf_types`, `zod`.
+- TypeScript (strict), ESM.
+- Runtime peers include `@sudobility/gltf_types`, `zod`.
 - Build `vite build && tsc -p tsconfig.build.json`; vitest; eslint/prettier.
 - Published `@sudobility/blender_types` to GitHub Packages via `Sudobility/workflows` CI.
 
